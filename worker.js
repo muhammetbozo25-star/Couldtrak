@@ -10,7 +10,7 @@ export default {
       if (path === "/api/health" && method === "GET") {
         return json({
           ok: true,
-          app: "Bolluca ColdTruck",
+          app: "Bolluca ColdTrack",
           device: "D25-0868",
           database: !!env.DB,
           termolog_key: !!env.TERMOLOG_API_KEY
