@@ -1,6 +1,8 @@
-name = "bolluca-coldtruck"
+
+name = "couldtrak"
 main = "worker.js"
-compatibility_date = "2026-12-08"
+compatibility_date = "2026-12-09"
+keep_vars = true
 
 [assets]
 directory = "./public"
@@ -9,5 +11,5 @@ run_worker_first = ["/api/*"]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "bolluca-coldtruck"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_name = "couldtrak-db"
+database_id = "fa23ccd7-2394-4e26-a3aa-d93ee8eebbbe"
